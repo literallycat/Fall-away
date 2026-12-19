@@ -21,8 +21,8 @@ Shader "Custom/AudioLinkRender"
 
             #include "UnityCG.cginc"
 			#include "../MSDFShaderPrintf.cginc"
-            #include "Packages/com.llealloo.audiolink/Runtime/Shaders/AudioLink.cginc"
-            #include "Packages/com.llealloo.audiolink/Runtime/Shaders/SmoothPixelFont.cginc"
+            #include "Assets/com.llealloo.audiolink/Runtime/Shaders/AudioLink.cginc"
+            #include "Assets/com.llealloo.audiolink/Runtime/Shaders/SmoothPixelFont.cginc"
 
         
 
